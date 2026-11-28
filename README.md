@@ -12,6 +12,10 @@ Track what you bought, what you listed and what you sold, and see your real prof
 - Unsold parts older than 30 days are highlighted so you know when to lower the price
 - Data stored locally in `~/.partpicker/partpicker.db`
 
+![Partpicker Pro Interface](docs/home-page.png)
+
+![Partpicker Pro Adding Item](docs/add-item.png)
+
 ## Tech
 
 Java 21 · JavaFX 21 · SQLite (JDBC) · Maven · JUnit 5 · GitHub Actions
