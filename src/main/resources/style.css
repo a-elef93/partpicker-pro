@@ -1,0 +1,17 @@
+.table-row-cell.stale:filled {
+    -fx-background-color: #fff3e0;
+}
+
+.table-row-cell.stale:filled:selected {
+    -fx-background-color: -fx-selection-bar;
+}
+
+.summary-bar {
+    -fx-background-color: #f5f5f7;
+    -fx-border-color: #d2d2d7;
+    -fx-border-width: 1 0 0 0;
+}
+
+.summary-value {
+    -fx-font-weight: bold;
+}
